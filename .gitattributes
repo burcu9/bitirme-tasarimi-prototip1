@@ -1,0 +1,4 @@
+# Deneysel veri dosyalarinin bayt yapisini koru
+*.csv -text
+*.npz binary
+*.pth binary

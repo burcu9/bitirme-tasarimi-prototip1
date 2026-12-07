@@ -1,0 +1,36 @@
+# Python sanal ortamları
+.venv/
+venv/
+env/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code ayarları
+.vscode/
+
+# İşletim sistemi dosyaları
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Geçici dosyalar
+*.tmp
+*.log
+~$*
+
+# Gizli bilgiler
+.env
+.env.*
+*.pem
+*.key
+
+# Paylaşım izni henüz doğrulanmamış veri seti
+dataset/
+
+# Kişisel içerik kontrolü bekleyen klasörler
+kendi_verim/
+rapor/
+rapor_notlari/
